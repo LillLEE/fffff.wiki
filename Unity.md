@@ -15,3 +15,7 @@ https://www.reddit.com/r/Unity3D/comments/43qw9d/make_pc_vr_games_without_an_ocu
 
 ****//How best to test VR when not always using a VR headset?//****
 https://forum.unity.com/threads/how-best-to-test-vr-when-not-always-using-a-vr-headset.532265/
+
+https://forums.oculusvr.com/developer/discussion/38014/use-mouse-to-control-oculus-scene-problems-with-y-axis
+
+
